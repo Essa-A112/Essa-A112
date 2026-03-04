@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Essa 👋
 
-<!--
-**Essa-A112/Essa-A112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have a background in mechanical engineering and robotics, with experience applying machine learning and data analysis to real-world decision problems.
 
-Here are some ideas to get you started:
+I am currently transitioning toward **financial modelling, quantitative analysis, and data-driven investment research**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work focuses on building analytical systems that combine **data engineering, statistical modelling, and interpretable machine learning** to support investment decisions.
+
+---
+
+## 🛠️ Skills
+
+- 🐍 Python  
+- 📊 Financial modelling  
+- 📈 Data analysis (Pandas, NumPy)  
+- 🤖 Machine learning  
+- 🔍 Explainable AI (SHAP)  
+- 📉 Data visualisation  
+
+---
+
+## 🚀 Current Focus
+
+I am currently developing projects that combine:
+
+- 💹 financial data analysis  
+- 🤖 predictive modelling  
+- 📊 investment decision support systems  
+- 🔍 interpretable machine learning  
+
+---
+
+## ⭐ Featured Project
+
+**Care Home Investment AI Dashboard**
+
+An AI-driven system designed to identify high-potential locations for care home investment across the UK.
+
+The project integrates **demographic, economic, and healthcare quality data** and presents interpretable insights through an interactive analytics dashboard built with Streamlit.
+
+---
+
+## 🎯 Interests
+
+- 📈 Quantitative finance  
+- 💰 Financial modelling  
+- 📊 Investment analysis  
+- 🤖 Applied machine learning  
+- 🧠 Decision support systems  
